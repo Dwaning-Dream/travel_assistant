@@ -1,0 +1,40 @@
+# ===== 换行符策略 =====
+# 所有文本文件统一以 LF 存储、以 LF 检出，避免 Windows / macOS / Linux
+# 协作时出现“整个文件都被改动”的假 diff。
+* text=auto eol=lf
+
+# 明确标记为文本，防止 auto 对不常见扩展名误判为二进制
+*.py             text eol=lf
+*.md             text eol=lf
+*.txt            text eol=lf
+*.json           text eol=lf
+*.toml           text eol=lf
+*.html           text eol=lf
+*.css            text eol=lf
+*.js             text eol=lf
+*.yml            text eol=lf
+*.yaml           text eol=lf
+*.example        text eol=lf
+.gitignore       text eol=lf
+.gitattributes   text eol=lf
+.python-version  text eol=lf
+uv.lock          text eol=lf
+
+# Windows 脚本保留 CRLF（当前项目未使用，作为约定先写上）
+*.bat            text eol=crlf
+*.cmd            text eol=crlf
+*.ps1            text eol=crlf
+
+# ===== 二进制文件：禁止任何换行转换与文本合并 =====
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.gif    binary
+*.ico    binary
+*.webp   binary
+*.pdf    binary
+*.zip    binary
+*.gz     binary
+*.woff   binary
+*.woff2  binary
+*.ttf    binary

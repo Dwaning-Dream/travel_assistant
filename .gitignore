@@ -1,0 +1,87 @@
+# ===== 密钥与环境变量 =====
+.env
+.env.*
+*.env
+!.env.example
+!*.env.example
+
+# ===== Python 虚拟环境与缓存 =====
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ===== IDE / 编辑器 =====
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 运行时产物与日志 =====
+*.log
+logs/
+
+# ===== deepagents 运行时产物 =====
+# FilesystemBackend(root_dir=".") 会把工具结果落盘到 large_tool_results/，
+# map_agent 的中间数据写到 tmp/，二者都不应进入版本库。
+large_tool_results/
+tmp/
+
+# ===== Node（amap-lbs-skill 依赖）=====
+node_modules/
+package-lock.json
+
+# ===== 高德 Key 等本地密钥文件 =====
+# amap-lbs-skill 会把真实 Web 服务 Key 写入技能目录下的 config.json，
+# 该文件绝不能提交；仓库只保留 config.example.json 模板。
+skills/amap-lbs-skill/config.json
+config.local.json
+*.key
+
+# ===== 测试与本地数据 =====
+*.local
+.coverage
+htmlcov/
+resp_test.json
+
+# ===== 编辑器备份与临时文件 =====
+*.bak
+*.backup
+*.orig
+*.old
+*~
+*.tmp
+*.temp
+*.rej
+
+# ===== 附件（按需；当前项目无此类文件）=====
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
